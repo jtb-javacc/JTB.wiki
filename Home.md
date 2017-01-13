@@ -1,3 +1,3 @@
 Welcome to the JTB wiki!<p>
-See <a href="https://github.com/jtb-javacc/JTB/wiki/Java-Tree-Builder-(JTB)-1.4.13">Current version information</a><p>
+See <a href="https://github.com/jtb-javacc/JTB/blob/develop/doc/jtb_doc.html">Current version information</a><p>
 
