@@ -1,5 +1,5 @@
 <font color="red">JTB</font> (Java Tree Builder) is a syntax tree builder and visitors generator to be used
- in front of <a href="http://javacc.dev.java.net">JavaCC (Java Compiler Compiler)</a>.<br>
+ in front of <a href="http://javacc.org">JavaCC (Java Compiler Compiler)</a>.<br>
 
 It takes a JavaCC grammar file as input (you just have to change the extension from
  "<font color="red">.jj</font>" to "<font color="red">.jtb</font>" and add a few options) and it automatically
