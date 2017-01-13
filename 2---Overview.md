@@ -1,4 +1,3 @@
-<h2>Overview</h2>
 <font color="red">JTB</font> (Java Tree Builder) is a syntax tree builder and visitors generator to be used
  in front of <a href="http://javacc.dev.java.net">JavaCC (Java Compiler Compiler)</a>.<br>
 
