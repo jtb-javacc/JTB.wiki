@@ -1,5 +1,5 @@
 Welcome to the JTB wiki!<p>
-<h3><a href="https://github.com/jtb-javacc/JTB/wiki/1---Last-updates">Last updates</a></h3>
+<h3><a href="1---Last-updates">Last updates</a></h3>
 <h3><a href="https://github.com/jtb-javacc/JTB/wiki/2---Overview">Overview</a></h3>
 <h3><a href="https://github.com/jtb-javacc/JTB/wiki/3---History">History</a></h3>
 <h3><a href="https://github.com/jtb-javacc/JTB/wiki/4---How-to-use">How to use></h3>
