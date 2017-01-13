@@ -1,7 +1,7 @@
 Environment:<p>
 JTB 1.4.7+ is meant to be used as a front end for JavaCC 5.0+, with a 1.6.0+ JDK, and so is command line by nature.<br>
 But it has been integrated within the <a href="https://sourceforge.net/projects/eclipse-javacc">JavaCC Eclipse Plugin<a>, which embeds the latest
- JTB version each time is is released, and avoids running the tool on the command line.<p>
+ JTB version each time is is released, and avoids running the tool on the command line.<br>
 It also exists as a Maven artifact in Maven Central (edu.purdue.cs.jtb).<p>
 
 On the command line:<p>
