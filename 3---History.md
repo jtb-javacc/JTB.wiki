@@ -1,4 +1,4 @@
-<h2>History</h2>
+
 01/2017 - 1.4.13 : minor fixes (missing space after modifier in local variable declaration, build files changes)<p>
 12/2016 - 1.4.12 : moved to GitHub, adapted to maven<p>
 04/2016 - 1.4.11 : fixed (added) spaces between the '<' and '>' and the token labels in the generated javadoc comments;
