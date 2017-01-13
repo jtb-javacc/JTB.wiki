@@ -1,3 +1,2 @@
-<h2>Support</h2>
 Feel free to report any bug or suggest enhancement at the
  <a href="https://github.com/jtb-javacc/JTB/issues">JTB GitHub site</a>.<p>
