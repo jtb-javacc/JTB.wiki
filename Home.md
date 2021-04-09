@@ -1,9 +1,11 @@
-Welcome to the JTB wiki!<p>
-<h3><a href="1---Last-updates.html">Last updates</a></h3>
-<h3><a href="2---Overview">Overview</a></h3>
-<h3><a href="3---History">History</a></h3>
-<h3><a href="4---How-to-use">How to use></h3>
-<h3><a href="5---Support">Support</a></h3>
-<h3><a href="6---Download">Download</a></h3>
+# Welcome to the JTB Wiki!
 
+## [Overview](Overview.html)
 
+## [Download](Download.html)
+
+## [How to use](How_to_use.html)
+
+## [Release notes](Release_notes.html)
+
+## [Support](Support.html)
